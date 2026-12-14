@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Build outputs & binaries
+dist/
+src-tauri/target/
+src-tauri/gen/
+DoomRead.exe
+*.pdb
+
+# Logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db
